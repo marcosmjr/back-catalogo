@@ -5,5 +5,14 @@
     "express": "^5.2.1",
     "mongodb": "^7.6.0"
   },
+   "name": "backend-catalogo",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
   "type": "module"
 }
