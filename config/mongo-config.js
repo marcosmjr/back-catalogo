@@ -11,7 +11,7 @@ export const conectarBanco = async () => {
     try {
         await client.connect();
         const db = client.db(dbName);
-        collection = db.collection('usuarios');
+        collection = db.collection('filmes');
         console.log('✅ Conectado ao MongoDB com sucesso!');
     } catch (error) {
         console.error('❌ Erro ao conectar ao MongoDB:', error);
